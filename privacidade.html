@@ -18,12 +18,15 @@
     ul { padding-left: 1.25em; }
     li { margin: 4px 0; }
     a { color: var(--azul); }
+    nav { display: flex; flex-wrap: wrap; gap: 20px; margin-bottom: 28px; }
+    nav a[aria-current] { color: var(--texto); font-weight: 600; text-decoration: none; }
     .data { color: var(--fraco); font-size: .94rem; }
     article + article { margin-top: 56px; padding-top: 40px; border-top: 1px solid var(--linha); }
   </style>
 </head>
 <body>
 <main>
+<nav><a href="./">Suporte</a><a href="tutorial.html">Tutorial</a><a href="privacidade.html" aria-current="page">Privacidade</a></nav>
 <article>
   <h1>Política de privacidade do Rabiscos</h1>
   <p class="data">Atualizada em 27 de dezembro de 2026 · <a href="#english" lang="en">English version</a></p>
